@@ -260,4 +260,5 @@ are required.
    acknowledgement is still printed and the order is unaffected.
 8. **No persistence.** There is no order database; the log file is the audit trail.
 #   t r a d i n g _ b o t  
+ #   t r a d i n g _ b o t  
  
